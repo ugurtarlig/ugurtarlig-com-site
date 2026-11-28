@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="de"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Datenklasse statt Ort: Warum „Cloud oder On-Prem?“ die falsche erste Frage ist - Ugur Tarlig</title><meta name="description" content="Bei KI im Gesundheitswesen beginnt fast jede Diskussion mit dem Betriebsort. Dabei ist der Ort nur ein Stellvertreter für die eigentliche Frage: Welche Daten fließen, und was verlangen sie? Vier Stellen, an denen KI die Datenklasse still verändert, und vier Fragen vor der Ortsfrage."><link rel="canonical" href="https://ugurtarlig.com/blog/datenklasse-statt-ort"><link rel="alternate" hreflang="de" href="https://ugurtarlig.com/blog/datenklasse-statt-ort"><link rel="alternate" hreflang="en" href="https://ugurtarlig.com/en/blog"><link rel="alternate" hreflang="x-default" href="https://ugurtarlig.com/blog/datenklasse-statt-ort"><link rel="alternate" type="application/rss+xml" title="Ugur Tarlig" href="/rss.xml"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:type" content="article"><meta property="og:title" content="Datenklasse statt Ort: Warum „Cloud oder On-Prem?“ die falsche erste Frage ist - Ugur Tarlig"><meta property="og:description" content="Bei KI im Gesundheitswesen beginnt fast jede Diskussion mit dem Betriebsort. Dabei ist der Ort nur ein Stellvertreter für die eigentliche Frage: Welche Daten fließen, und was verlangen sie? Vier Stellen, an denen KI die Datenklasse still verändert, und vier Fragen vor der Ortsfrage."><meta property="og:url" content="https://ugurtarlig.com/blog/datenklasse-statt-ort"><meta property="og:image" content="https://ugurtarlig.com/og/tarlig-com.svg"><meta property="og:locale" content="de_DE"><meta property="article:published_time" content="2026-11-28T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;adc780f5219047e2bd18241039012c00&quot;}"></script><link rel="stylesheet" href="/_astro/BaseLayout.CA9n_INZ.css"></head> <body> <header class="site-header"> <div class="container header-inner"> <a class="brand" href="/" aria-label="Ugur Tarlig Startseite"> <span class="brand-mark" aria-hidden="true">UT</span> <span class="brand-text">Ugur Tarlig</span> </a> <nav class="site-nav" aria-label="Hauptnavigation"> <a href="/blog" class="nav-featured">Blog</a><a href="/#work">Arbeit</a><a href="/#track-record">Erfahrung</a><a href="/ueber-mich">Über mich</a><a href="/#contact">Kontakt</a> <a class="lang-switch" href="/en/blog" aria-label="Switch to English">English</a> </nav> </div> </header> <main>  <article class="container narrow-page"> <p class="eyebrow">28. November 2026 &middot; 1.189 W&ouml;rter &middot; 6 Min. Lesezeit</p> <h1>Datenklasse statt Ort: Warum „Cloud oder On-Prem?“ die falsche erste Frage ist</h1>  <p>Fast jede Diskussion über KI im Gesundheitswesen beginnt mit derselben Frage: Cloud oder On-Prem? Die Frage klingt nach Sicherheit, und sie wird meist mit großer Überzeugung beantwortet, in die eine oder die andere Richtung. Ich halte sie für die falsche erste Frage. Nicht weil der Betriebsort egal wäre, sondern weil er nur ein Stellvertreter ist für das, was eigentlich gemeint ist: Welche Daten fließen hier, wer darf sie sehen, und was passiert, wenn sie dort landen, wo sie nicht hingehören?</p>
+<p>Wer mit dem Ort anfängt, beantwortet diese Fragen einmal pauschal für alle Daten. Wer mit der Datenklasse anfängt, beantwortet sie für jeden Anwendungsfall so streng wie nötig und so offen wie möglich. Das ist der Unterschied zwischen einer Grundsatzdebatte und einer Architektur.</p>
+<nav class="toc" aria-label="Inhalt"><p class="toc-title">Inhalt</p><ol><li><a href="#der-ort-ist-ein-stellvertreter">Der Ort ist ein Stellvertreter</a></li><li><a href="#was-eine-datenklasse-festlegt">Was eine Datenklasse festlegt</a></li><li><a href="#vier-stellen-an-denen-ki-die-datenklasse-still-verändert">Vier Stellen, an denen KI die Datenklasse still verändert</a></li><li><a href="#aus-der-praxis-die-klasse-entschied-was-in-den-index-durfte">Aus der Praxis: Die Klasse entschied, was in den Index durfte</a></li><li><a href="#vier-fragen-vor-der-ortsfrage">Vier Fragen vor der Ortsfrage</a></li></ol></nav>
+<h2 id="der-ort-ist-ein-stellvertreter">Der Ort ist ein Stellvertreter</h2>
+<p>Der eigene Rechenraum ist nicht automatisch sicher. Ein Server im Keller, dessen letzter Patch Monate zurückliegt, auf den zu viele Konten Administratorrechte haben und dessen Protokolle niemand liest, schützt Gesundheitsdaten schlechter als ein sauber betriebener Dienst bei einem geprüften Anbieter. Umgekehrt ist die Cloud im Gesundheitswesen nicht grundsätzlich verboten. Der Gesetzgeber hat 2024 mit § 393 SGB V geregelt, unter welchen Bedingungen Gesundheitsdaten in Cloud-Diensten verarbeitet werden dürfen, unter anderem mit einem Testat nach dem Kriterienkatalog C5 des Bundesamts für Sicherheit in der Informationstechnik.</p>
+<p>Beide Lager haben also einen Punkt, und beide reden an der eigentlichen Frage vorbei. „Wir sind on-prem“ ist eine Beschreibung der Infrastruktur, keine Aussage über den Schutz der Daten. „Wir gehen in die Cloud“ ebenso wenig. Was eine Organisation schützen muss, ergibt sich nicht aus dem Ort, sondern aus der Art der Daten.</p>
+<h2 id="was-eine-datenklasse-festlegt">Was eine Datenklasse festlegt</h2>
+<p>Eine Datenklasse ist eine Einstufung nach Schutzbedarf. Die meisten Häuser nutzen vier Stufen. Die Namen unterscheiden sich, die Logik kaum. Für KI im Gesundheitswesen sieht ein typisches Schema so aus:</p>
+<table>
+  <thead>
+    <tr><th>Klasse</th><th>Beispiele</th><th>Typische Folge für KI</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Öffentlich</td><td data-label="Beispiele">Veröffentlichte Leitlinien, Texte der Website, Pressemitteilungen</td><td data-label="Für KI">Jedes Modell, auch öffentliche Dienste</td></tr>
+    <tr><td>Intern</td><td data-label="Beispiele">Richtlinien, Verfahrensanweisungen, Intranet, Organisationshandbuch</td><td data-label="Für KI">Geprüfter Dienst mit Vertrag zur Auftragsverarbeitung im europäischen Rechtsraum</td></tr>
+    <tr><td>Vertraulich</td><td data-label="Beispiele">Personal- und Vertragsdaten, Finanzzahlen, Dienstpläne mit Namen</td><td data-label="Für KI">Wie intern, dazu Rechte je Rolle und Protokollierung jedes Zugriffs</td></tr>
+    <tr><td>Streng vertraulich</td><td data-label="Beispiele">Patientendaten, Befunde, Arztbriefe, Gesundheitsdaten von Beschäftigten</td><td data-label="Für KI">Eigener Betrieb oder eine Umgebung, die vertraglich und technisch ausdrücklich dafür freigegeben ist</td></tr>
+  </tbody>
+</table>
+<p>Die oberste Stufe hat im Gesundheitswesen einen eigenen rechtlichen Rahmen: Gesundheitsdaten gehören nach Art. 9 DSGVO zu den besonderen Kategorien personenbezogener Daten, und wer im Gesundheitswesen arbeitet, unterliegt oft der Schweigepflicht nach § 203 StGB, die auch für die Dienstleister gilt, die mitwirken. Das Schema ist ein Muster, keine Vorgabe. Welche Stufen ein Haus hat und was es darin erlaubt, legt es selbst fest, gemeinsam mit Datenschutz und Informationssicherheit.</p>
+<p>Aus der Klasse folgt, was für einen Datenfluss gilt, und zwar ziemlich konkret:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Frage</th><th>Was die Datenklasse dazu festlegt</th></tr></thead><tbody><tr><td>Wer darf zugreifen?</td><td>Rollen, Freigabe je Dokument oder je Anwendung, Nachweis der Anmeldung</td></tr><tr><td>Wo darf verarbeitet werden?</td><td>Rechtsraum, Anbieter mit Testat, eigener Betrieb oder beides</td></tr><tr><td>Unter welchem Vertrag?</td><td>Auftragsverarbeitung, Verpflichtung auf die Schweigepflicht, Unterauftragnehmer</td></tr><tr><td>Was wird protokolliert, wie lange?</td><td>Inhalt oder nur Metadaten, Aufbewahrung, wer die Protokolle lesen darf</td></tr><tr><td>Wer hält die Schlüssel?</td><td>Verschlüsselung beim Anbieter oder mit eigenen Schlüsseln</td></tr></tbody></table>
+<p>Erst wenn diese Zeilen ausgefüllt sind, lohnt die Frage nach dem Ort. Dann ist sie meist schnell beantwortet, und oft lautet die Antwort: für verschiedene Anwendungsfälle verschieden.</p>
+<h2 id="vier-stellen-an-denen-ki-die-datenklasse-still-verändert">Vier Stellen, an denen KI die Datenklasse still verändert</h2>
+<p>Bei klassischen Anwendungen ist die Datenklasse vergleichsweise stabil: Ein Dienstplan bleibt ein Dienstplan. Bei KI ändert sie sich an Stellen, an die beim Entwurf selten jemand denkt.</p>
+<p><strong>Der Prompt hat eine Datenklasse.</strong> Ein Assistent für Richtlinien und Verfahrensanweisungen verarbeitet interne Dokumente. Sobald jemand einen Arztbrief hineinkopiert, um ihn zusammenfassen zu lassen, verarbeitet er Gesundheitsdaten. Die Klasse eines KI-Dienstes bestimmt nicht der Zweck, für den er gebaut wurde, sondern das Sensibelste, was Menschen hineintippen können. Entweder die Plattform ist dafür ausgelegt, oder sie erkennt und verhindert es.</p>
+<p><strong>Der Index erbt die strengste Klasse seiner Dokumente.</strong> Wer Dokumente für eine Suche mit KI aufbereitet, zerlegt sie in Abschnitte und legt sie als Vektoren ab. Diese Vektoren sind keine Anonymisierung. Aus ihnen lassen sich Inhalte teilweise zurückgewinnen, und die Abschnitte selbst liegen ohnehin daneben. Ein Index, in dem ein einziges streng vertrauliches Dokument liegt, ist ein streng vertraulicher Index.</p>
+<p><strong>Protokolle erben die Klasse der Inhalte.</strong> Für Nachvollziehbarkeit und Haftung ist es richtig, Anfragen und Antworten zu protokollieren. Warum das kein Detail ist, habe ich <a href="/blog/ki-haftung-architekturproblem">beim Thema KI-Haftung</a> beschrieben. Nur: Wer Prompts mit Gesundheitsdaten protokolliert, speichert Gesundheitsdaten, mit allen Pflichten zu Zugriff, Aufbewahrung und Löschung. Das Protokoll ist oft der am schlechtesten geschützte Ort einer KI-Plattform.</p>
+<p><strong>Der Modellanbieter sieht, was im Kontext steht.</strong> Was als Kontext an ein Modell geht, verlässt den eigenen Verantwortungsbereich, sobald das Modell nicht im eigenen Betrieb läuft. Ob das zulässig ist, hängt nicht davon ab, ob der Anbieter vertrauenswürdig wirkt, sondern davon, ob Vertrag, Testat und Rechtsraum zur Klasse der Daten passen.</p>
+<p>Aus diesen vier Punkten folgt eine Architektur, die nicht mit Ja oder Nein antwortet, sondern mit einer Weiche. Ein zentraler Zugang, ein Gateway vor den Modellen, leitet jede Anfrage nach ihrer Klasse: Unkritisches darf an einen geprüften Dienst gehen, besonders Geschütztes nur an Modelle im eigenen Betrieb oder in einer Umgebung, die vertraglich und technisch dafür freigegeben ist. Das ist kein Kompromiss zwischen Cloud und On-Prem, sondern die Antwort auf eine besser gestellte Frage. Und es verwandelt ein pauschales Verbot in einen Weg: So geht es, statt so nicht.</p>
+<h2 id="aus-der-praxis-die-klasse-entschied-was-in-den-index-durfte">Aus der Praxis: Die Klasse entschied, was in den Index durfte</h2>
+<p>Bei der GenAI-Plattform, die ich in meiner vorigen Rolle aufgebaut und für rund 750 Mitarbeitende eingeführt habe, war das keine theoretische Frage. Welche Quellen in die Wissensbasis durften, entschied ihre Klasse, nicht ihr Speicherort: freigegebene Verfahrensanweisungen, Dokumente des Qualitätsmanagements, Intranet und Wikis ja, Patientendaten nein. Personenbezogene Angaben wurden vor der Aufbereitung herausgefiltert, und jede Antwort verwies auf das Originaldokument, damit sie nachprüfbar blieb.</p>
+<p>Die meiste Arbeit steckte genau dort, in der Datenpipeline, nicht im Modell. Im Rückblick würde ich die Klassifizierung noch früher und noch ausdrücklicher machen: als erste Spalte in der Liste der Anwendungsfälle, vor der Frage nach dem Werkzeug.</p>
+<h2 id="vier-fragen-vor-der-ortsfrage">Vier Fragen vor der Ortsfrage</h2>
+<p>Bevor jemand in einer Runde „Cloud oder On-Prem?“ fragt, lohnen vier andere Fragen:</p>
+<ol>
+<li><strong>Welche Datenklassen berührt dieser Anwendungsfall,</strong> und zwar nicht nur über die Quellen, sondern auch über Prompt, Index und Protokoll?</li>
+<li><strong>Was verlangt die strengste dieser Klassen</strong> an Zugriff, Vertrag, Protokollierung und Schlüsseln?</li>
+<li><strong>Welche Betriebsorte erfüllen das nachweisbar,</strong> mit Testat, Vertrag und Rechtsraum, und nicht nur dem Gefühl nach?</li>
+<li><strong>Wie wechseln wir den Ort,</strong> wenn sich die Bewertung ändert, ein Anbieter wegfällt oder ein besseres Modell verfügbar wird?</li>
+</ol>
+<p>Die erste Frage ist die wichtigste und die, die am häufigsten übersprungen wird. In meinem <a href="/blog/mein-architekturhaus">Architekturhaus</a> steht sie auf der linken Seite: erst verstehen, welche Daten im Spiel sind, dann gestalten, wo sie verarbeitet werden. Der vierten Frage, wie man den Ort wechseln kann, ohne die Plattform neu zu bauen, widme ich einen eigenen Beitrag.</p> </article>  </main> <footer class="footer"> <div class="container footer-inner"> <span>&copy; 2026 Ugur Tarlig</span> <span class="footer-contact">Kontakt: <a href="mailto:kontakt@ugurtarlig.com">kontakt@ugurtarlig.com</a></span> <div class="footer-links"> <a href="https://www.linkedin.com/in/ugurtarlig" target="_blank" rel="noopener">LinkedIn</a> <a href="/imprint">Impressum</a> <a href="/privacy">Datenschutz</a> </div> </div> </footer> </body></html>
